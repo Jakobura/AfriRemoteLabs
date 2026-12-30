@@ -32,6 +32,12 @@ Physical instrument availability depends on installation, commissioning, institu
 
 An explainable deep-learning research initiative for chest X-ray-based tuberculosis screening in resource-constrained settings. Further independent validation, clinical evaluation and applicable ethical and regulatory approvals are needed before clinical deployment.
 
+#### Related publication
+
+Agumba, J. O., Juma, E. S., Pembere, A., & Nyongesa, J. M. (2026). *Development and deployment of an explainable deep learning prediction model for tuberculosis detection from chest X-rays in resource-constrained high-burden settings*. **BMJ Innovations**. Published online 24 December 2026. [Publisher article (bmjinnov-2026-001624)](https://innovations.bmj.com/content/early/2026/12/24/bmjinnov-2026-001624).
+
+The study describes development and internal evaluation of an explainable chest-radiograph classification framework. It is a research contribution, not evidence of independent clinical validation or regulatory approval.
+
 ### Scientific AI and digital analysis
 
 The platform showcases scientific computing and data analysis resources, including tools for spectroscopy, X-ray diffraction, scientific images, measurement uncertainty, surface characterization, electrochemistry and thermal measurements.
