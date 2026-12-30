@@ -63,3 +63,10 @@ For current services, access requirements, partnerships, and collaboration oppor
 - **LinkedIn project portfolio:** https://www.linkedin.com/in/john-agumba-jakobura/details/projects/
 - **GitHub profile:** https://github.com/Jakobura
 
+
+
+## Research collaboration and reuse
+
+- [Research profile and related projects](https://github.com/Jakobura) · [ORCID](https://orcid.org/0000-0003-1990-9137)
+- [Contributing and research collaboration](CONTRIBUTING.md)
+
