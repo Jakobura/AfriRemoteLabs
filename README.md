@@ -70,3 +70,7 @@ For current services, access requirements, partnerships, and collaboration oppor
 - [Research profile and related projects](https://github.com/Jakobura) · [ORCID](https://orcid.org/0000-0003-1990-9137)
 - [Contributing and research collaboration](CONTRIBUTING.md)
 
+
+## Reproducibility and examples
+
+See [reproducible examples and verification guidance](examples/README.md). These demonstrate the documented workflow and do not establish independent scientific validation.
